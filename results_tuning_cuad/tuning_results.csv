@@ -1,0 +1,25 @@
+phase,params,silhouette,time
+top2vec,"{'n_neighbors': 10, 'n_components': 5, 'min_cluster_size': 15}",0.17285002768039703,42.07094979286194
+top2vec,"{'n_neighbors': 10, 'n_components': 5, 'min_cluster_size': 25}",0.5542687177658081,31.97825813293457
+top2vec,"{'n_neighbors': 10, 'n_components': 10, 'min_cluster_size': 15}",0.17057977616786957,30.408719301223755
+top2vec,"{'n_neighbors': 10, 'n_components': 10, 'min_cluster_size': 25}",0.4867410361766815,32.55519962310791
+top2vec,"{'n_neighbors': 15, 'n_components': 5, 'min_cluster_size': 15}",0.1985938996076584,33.06051421165466
+top2vec,"{'n_neighbors': 15, 'n_components': 5, 'min_cluster_size': 25}",0.3517310619354248,32.23611664772034
+top2vec,"{'n_neighbors': 15, 'n_components': 10, 'min_cluster_size': 15}",0.19787056744098663,31.986364364624023
+top2vec,"{'n_neighbors': 15, 'n_components': 10, 'min_cluster_size': 25}",0.3421255946159363,33.180954933166504
+top2vec,"{'n_neighbors': 30, 'n_components': 5, 'min_cluster_size': 15}",0.27748435735702515,42.822754859924316
+top2vec,"{'n_neighbors': 30, 'n_components': 5, 'min_cluster_size': 25}",0.3294968605041504,42.820403814315796
+top2vec,"{'n_neighbors': 30, 'n_components': 10, 'min_cluster_size': 15}",0.3134654462337494,43.90284824371338
+top2vec,"{'n_neighbors': 30, 'n_components': 10, 'min_cluster_size': 25}",0.38423892855644226,43.59225344657898
+node2vec,"{'dimensions': 64, 'walk_length': 20, 'num_walks': 10}",0.5307987332344055,32.20588159561157
+node2vec,"{'dimensions': 64, 'walk_length': 20, 'num_walks': 20}",0.5736039876937866,44.75379967689514
+node2vec,"{'dimensions': 64, 'walk_length': 30, 'num_walks': 10}",0.5888718366622925,38.21962213516235
+node2vec,"{'dimensions': 64, 'walk_length': 30, 'num_walks': 20}",0.48560631275177,54.39943051338196
+node2vec,"{'dimensions': 64, 'walk_length': 50, 'num_walks': 10}",0.4625605046749115,53.66920208930969
+node2vec,"{'dimensions': 64, 'walk_length': 50, 'num_walks': 20}",0.4998641908168793,87.06771206855774
+node2vec,"{'dimensions': 128, 'walk_length': 20, 'num_walks': 10}",0.5797857642173767,31.66388773918152
+node2vec,"{'dimensions': 128, 'walk_length': 20, 'num_walks': 20}",0.5315660238265991,42.71091556549072
+node2vec,"{'dimensions': 128, 'walk_length': 30, 'num_walks': 10}",0.5470281839370728,36.183167695999146
+node2vec,"{'dimensions': 128, 'walk_length': 30, 'num_walks': 20}",0.5097915530204773,50.13294291496277
+node2vec,"{'dimensions': 128, 'walk_length': 50, 'num_walks': 10}",0.46769073605537415,48.24818468093872
+node2vec,"{'dimensions': 128, 'walk_length': 50, 'num_walks': 20}",0.49276629090309143,74.78816485404968

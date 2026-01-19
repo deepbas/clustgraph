@@ -1,0 +1,22 @@
+# GPU-accelerated dependencies for legal document clustering
+# This requirements file includes GPU-specific packages
+
+# Include all CPU requirements
+-r requirements.txt
+
+# CuML for GPU-accelerated machine learning
+# Installation: conda install -c rapidsai -c conda-forge cuml cuml-dev
+cudf-cu11>=23.08.00
+cuml-cu11>=23.08.00
+cupy-cuda11x>=12.0.0
+
+# GPU version of PyTorch for PyG
+# torch==2.0.1+cu118
+# torchvision==0.15.2+cu118
+# torchaudio==2.0.2+cu118
+
+# GPU-accelerated version of node2vec (optional)
+# torch_geometric with CUDA support
+torch-geometric>=2.3.0
+
+# Note: For best performance with GPUs, ensure CUDA 11.x is installed

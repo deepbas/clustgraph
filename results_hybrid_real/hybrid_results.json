@@ -1,0 +1,82 @@
+{
+  "metrics": {
+    "internal": {
+      "silhouette": 0.3486495912075043,
+      "davies_bouldin": 6.632389042942358,
+      "calinski_harabasz": 198.25339819891974
+    },
+    "external": {
+      "adjusted_rand": NaN,
+      "normalized_mutual_info": NaN,
+      "v_measure": NaN
+    },
+    "coherence": {
+      "avg_coherence": NaN,
+      "min_coherence": NaN,
+      "max_coherence": NaN
+    },
+    "statistics": {
+      "n_clusters": 25,
+      "mean_cluster_size": 125.72,
+      "std_cluster_size": 70.40370444799052,
+      "min_cluster_size": 22,
+      "max_cluster_size": 334
+    }
+  },
+  "n_topics": 25,
+  "train_time": 120.67138671875,
+  "config": {
+    "top2vec_config": {
+      "embedding_model": "all-MiniLM-L6-v2",
+      "speed": "deep-learn",
+      "workers": 8,
+      "umap_args": {
+        "n_neighbors": 20,
+        "n_components": 15,
+        "min_dist": 0.05,
+        "metric": "cosine",
+        "random_state": 42,
+        "verbose": false
+      },
+      "hdbscan_args": {
+        "min_cluster_size": 30,
+        "min_samples": 15,
+        "metric": "euclidean",
+        "cluster_selection_method": "eom",
+        "prediction_data": true
+      },
+      "hdbscan_args_small": {
+        "min_cluster_size": 8,
+        "min_samples": 3,
+        "metric": "euclidean",
+        "cluster_selection_method": "eom",
+        "prediction_data": true
+      },
+      "min_count": 3,
+      "random_state": 42,
+      "use_gpu": true
+    },
+    "node2vec_config": {
+      "dimensions": 256,
+      "walk_length": 50,
+      "num_walks": 40,
+      "workers": 8,
+      "window": 10,
+      "min_count": 1,
+      "sg": 1,
+      "iter": 10,
+      "hs": 0,
+      "negative": 10,
+      "random_state": 42,
+      "use_gpu": false,
+      "p": 1.0,
+      "q": 1.0,
+      "epochs": 10,
+      "temp_folder": null,
+      "seed": 42
+    },
+    "n_clusters": 25,
+    "use_gpu": true,
+    "num_topics": 25
+  }
+}
