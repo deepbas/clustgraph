@@ -1,0 +1,124 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.env
+.venv
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Data directories (large files)
+# Ignore all contents of data directories recursively, but allow tracking of .gitkeep files
+data/**
+!data/.gitkeep
+
+# Results directories
+results/**
+!results/.gitkeep
+results_hybrid_real/**
+!results_hybrid_real/.gitkeep
+results_tuning/**
+!results_tuning/.gitkeep
+results_tuning_cuad/**
+!results_tuning_cuad/.gitkeep
+
+# Figures (if large)
+figures/**
+!figures/.gitkeep
+
+# Large file extensions (common data formats)
+*.csv
+*.tsv
+*.jsonl
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.joblib
+*.zip
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+*.xz
+*.bz2
+*.gz
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Coverage
+.coverage
+htmlcov/
+
+# PyTest
+.pytest_cache/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Profiling data
+.prof
+
+# System files
+*.bak
+*.backup
+*.test
+
+# Project-specific exclusions (add your own below)
+# !data/important_config.yaml
